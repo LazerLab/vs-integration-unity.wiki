@@ -1,0 +1,1 @@
+The DataCollector is used to collect experiment data and send back to Volunteer Science using the Volunteer Science `submit` call.
