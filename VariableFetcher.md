@@ -1,1 +1,1 @@
-The VariableFetcher is used to retrieve data from the key-value store in the Volunteer Science API: `variables`.
+The `VariableFetcher` is used to retrieve data from the key-value store in the Volunteer Science API: `variables`.
