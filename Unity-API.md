@@ -10,4 +10,5 @@ The Unity API is currently made up of three primary classes:
 - [`ExperimentController`](ExperimentController)
 - [`VariableFetcher`](VariableFetcher)
 - [`DataCollector`](DataCollector)
+
 Each of these classes provides access to different parts of the [Volunteer Science API](https://volunteerscience.com/docs/api.html).
