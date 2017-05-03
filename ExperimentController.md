@@ -1,0 +1,1 @@
+The `ExperimentController` is used to modify the state of the experiment and modify/retrieve player information found in every Volunteer Science experiment. 
