@@ -8,6 +8,7 @@ Creates a new experiment with the provided name. Uses the name as a lookup key.
 
 
 `public Experiment GetExperiment(string name)`
+
 Fetches the existing experiment if it exists. Creates a new experiment if not.
 
 
