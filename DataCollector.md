@@ -2,11 +2,10 @@
 The `DataCollector` is used to collect experiment data and send back to Volunteer Science using the Volunteer Science `submit` call.
 
 # Public Functions
-`public Experiment TrackExperiment(string instanceName)`
-
+```public Experiment TrackExperiment(string instanceName)``
 Creates a new experiment with the provided name. Uses the name as a lookup key.
 
-`public Experiment GetExperiment(string name)`
+```public Experiment GetExperiment(string name)```
 
 Fetches the existing experiment if it exists. Creates a new experiment if not.
 
