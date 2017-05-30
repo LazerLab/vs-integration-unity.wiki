@@ -1,6 +1,9 @@
 # Abstract
 This repository provides integration between [Unity WebGL builds](https://docs.unity3d.com/Manual/webgl-gettingstarted.html) (HTML5) and the [Volunteer Science platform](https://volunteerscience.com/). This is done through [message passing](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) between the player page (where the Unity game is hosted) and the host page (where the Volunteer Science application is running).
 
+# Status
+_Work in Progress_
+
 # Components
 The code within the integration is broken down into three primary components:
 - **[Unity API](Unity-API)**: used within Unity projects to access Volunteer Science
