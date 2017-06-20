@@ -1,6 +1,6 @@
 The [Volunteer Science Host Scripts](https://github.com/LazerLab/vs-integration-unity/tree/master/Host) provide handlers for distributing and processing information from the Unity Player. Due to the embedded nature of WebGL builds on Volunteer Science, these scripts must be uploaded to your Volunteer Science experiment as the player itself does not have direct access to the Volunteer Science API. Note that you should update the `src` attribute of the `iframe` on the `index.html` to match the appropriate WebGL build (must be an **https** URL). Also note Volunteer Science removes `-` characters from file names, so the `index.html` file's references reflect this.
 
 There are three files necessary on the host side (which should be uploaded to the Volunteer Science project):
-- [index.html](https://github.com/LazerLab/vs-integration-unity/blob/master/Host/index.html)
-- [vsunityhost.js](https://github.com/LazerLab/vs-integration-unity/blob/master/Host/vsunityhost.js)
-- [vsunityglobals.js](https://github.com/LazerLab/vs-integration-unity/blob/master/Host/vsunityglobals.js)
+- [index.html](https://github.com/LazerLab/vs-integration-unity/blob/master/Host/index.html): contains an iFrame to display the Unity game and an HTML5 Canvas to show the loading screen. Also includes references to the JavaScript files
+- [vsunityhost.js](https://github.com/LazerLab/vs-integration-unity/blob/master/Host/vsunityhost.js): contains the host side logic for integrating Volunteer Science with Unity. Handles sending and receiving information and requests. Also displays the loading screen.
+- [vsunityglobals.js](https://github.com/LazerLab/vs-integration-unity/blob/master/Host/vsunityglobals.js): shared between the player and the host side logic. Contains constants which are used as keys in the events passed back and forth.
