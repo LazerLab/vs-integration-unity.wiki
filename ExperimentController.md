@@ -1,5 +1,25 @@
 The `ExperimentController` is used to modify the state of the experiment and modify/retrieve player information found in every Volunteer Science experiment. 
+***
+`public void Initialize();`
 
-public void Initialize();
-public void SubscribeToInitialize(Action callback);
-public void UnsubscribeFromInitialize(Action callback);
+Called by Volunteer Science as soon as both the `initialize()` call has been made from the Volunteer Science host, and the Unity player has fully loaded.
+***
+`public void SubscribeToInitialize(Action callback);`
+
+Subscribes actions to run in response to the `initialize()` call from Volunteer Science.
+***
+`public void UnsubscribeFromInitialize(Action callback);`
+
+Unsubscribes actions from running in response to the `initialize()` call from Volunteer Science.
+***
+`public void CompleteExperiment();`
+
+A call to indicate to the Volunteer Science platform the experiment is complete.
+***
+`public IntFetchAction GetRound(Action<int> callback);`
+
+Fetches the current round number from Volunteer Science (asynchronously)
+***
+`public IntFetchAction GetSeed(Action<int> callback);`
+
+Fetches a random integer from Volunteer Science (asynchronously)
