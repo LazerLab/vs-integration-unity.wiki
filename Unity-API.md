@@ -12,4 +12,4 @@ The Unity API is currently made up of four primary classes:
 - **[DataCollector](DataCollector)**
 - **[PlayerController](PlayerController)**
 
-Each of these classes provides access to different parts of the [Volunteer Science API](https://volunteerscience.com/docs/api.html).
+Each of these classes provides access to different functions within the [Volunteer Science API](https://volunteerscience.com/docs/api.html).
