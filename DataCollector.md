@@ -1,5 +1,5 @@
 # Abstract
-The `DataCollector` is a class within the [Unity API](Unity-Api) which is used to collect experiment data and send back to Volunteer Science using the Volunteer Science `submit` call.
+The [`DataCollector`](https://github.com/LazerLab/vs-integration-unity/blob/master/Assets/Scripts/VolunteerScience/DataCollection/DataCollector.cs) is a class within the [Unity API](Unity-Api) which is used to collect experiment data and send back to Volunteer Science using the Volunteer Science `submit` call.
 
 # Public Functions
 `public Experiment TrackExperiment(string instanceName)`
