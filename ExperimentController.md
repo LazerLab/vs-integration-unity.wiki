@@ -1,5 +1,5 @@
 # Abstract
-The `ExperimentController` is used to modify the state of the experiment and modify/retrieve player information found in every Volunteer Science experiment. 
+The `ExperimentController` is a class within the Unity API which is used to modify the state of the experiment and modify/retrieve player information found in every Volunteer Science experiment. 
 
 # Public Functions
 ***
