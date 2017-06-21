@@ -1,5 +1,5 @@
 # Usage
-You can import all of the scripts within the Unity API by downloading and importing the latest .unitypackage file on the [Releases](https://github.com/LazerLab/vs-integration-unity/releases) page. You can utilize the scripts available in the API by adding the namespace with the `using` directive at the top of your script:
+You can import all of the scripts within the Unity API by downloading and importing the latest `.unitypackage` file on the [Releases](https://github.com/LazerLab/vs-integration-unity/releases) page. You can utilize the scripts available in the API by adding the namespace with the `using` directive at the top of your script:
 `using VolunteerScience`
 
 # Requirements
