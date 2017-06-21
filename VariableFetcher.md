@@ -1,5 +1,5 @@
 # Abstract
-The [`VariableFetcher`](https://github.com/LazerLab/vs-integration-unity/blob/master/Assets/Scripts/VolunteerScience/Variables/VariableFetcher.cs) is a class within the [Unity API](Unity-API) which is used to retrieve data from the key-value store in the Volunteer Science API: `variables`.
+The [`VariableFetcher`](https://github.com/LazerLab/vs-integration-unity/blob/master/Assets/Scripts/VolunteerScience/Variables/VariableFetcher.cs) is a class within the [Unity API](Unity-API) which is used to retrieve data from the key-value store on the Volunteer Science platform: `variables`. These variables are specific to the experiment currently running. They are created and customized by the creator of the experiment.
 
 # Public Functions
 ***
