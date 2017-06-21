@@ -1,5 +1,5 @@
 # Abstract
-The `PlayerController` is a class within the [Unity API](Unity-API) which provides calls related to the players in the game
+The [`PlayerController`](https://github.com/LazerLab/vs-integration-unity/blob/master/Assets/Scripts/VolunteerScience/PlayerController/PlayerController.cs) is a class within the [Unity API](Unity-API) which provides calls related to the players in the game
 
 # Public Functions
 ***
