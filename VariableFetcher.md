@@ -1,5 +1,5 @@
 # Abstract
-The `VariableFetcher` is used to retrieve data from the key-value store in the Volunteer Science API: `variables`.
+The `VariableFetcher` is a class within the [Unity API](Unity-API) which is used to retrieve data from the key-value store in the Volunteer Science API: `variables`.
 
 # Public Functions
 ***
