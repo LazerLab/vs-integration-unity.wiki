@@ -1,5 +1,5 @@
 # Abstract
-The `PlayerController` is a class within the Unity API which provides calls related to the players in the game
+The `PlayerController` is a class within the [Unity API](Unity-API) which provides calls related to the players in the game
 
 # Public Functions
 ***
